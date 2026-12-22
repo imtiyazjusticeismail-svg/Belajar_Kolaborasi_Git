@@ -1,4 +1,1 @@
-﻿Belajar Git Source Control
-
-Nama Lengkap Kamu : Imtiyaz
-Saya senang belajar Git Source Control di Gamelab Indonesia
+﻿Belajar Git Source Control - versi master
