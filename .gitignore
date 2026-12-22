@@ -1,1 +1,5 @@
-Git_Source_Control_MarcelinoAlfin.txt
+﻿*.log
+*.tmp
+__pycache__/
+.DS_Store
+Thumbs.db
